@@ -96,4 +96,4 @@ Edit/Delete buttons work **automatically** for all customers.
   - `npm run build` then deploy `build/` folder to Netlify / Vercel / GitHub Pages
 - **Backend**:
   - Deploy on platforms like Render, Heroku, or your own server
-
+ 
